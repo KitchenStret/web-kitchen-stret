@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Stret — Risol Renyah & Lumer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FAF6F0;
+            color: #291D12;
+            overflow-x: hidden; /* Mencegah layar geser ke samping di HP */
+        }
+
+        h1, h2, h3, .font-display {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .crispy-gradient {
+            background: linear-gradient(135deg, #D97706 0%, #B45309 100%);
+        }
+
+        .card-hover {
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px -10px rgba(180, 83, 9, 0.15);
+        }
+
+        /* Penyesuaian Khusus Layar HP */
+        @media (max-width: 767px) {
+            h1 {
+                font-size: 2.25rem !important; /* Ukuran teks judul di HP */
+                line-height: 1.2 !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-amber-200 selection:text-amber-900">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-[#FAF6F0]/90 backdrop-blur-md border-b border-amber-900/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
+            <!-- Logo Brand -->
+            <a href="#home" class="flex items-center gap-2 sm:gap-3 group">
+                <div
+                    class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl crispy-gradient flex items-center justify-center text-white font-display font-extrabold text-sm sm:text-xl shadow-md shadow-amber-700/20 group-hover:scale-105 transition">
+                    KS
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-base sm:text-xl tracking-tight text-[#291D12] block leading-none">Kitchen Stret</span>
+                    <span class="text-[9px] sm:text-[11px] font-semibold uppercase tracking-widest text-amber-700">Homemade Risol</span>
+                </div>
+            </a>
+
+            <!-- Menu Navigasi (Hanya Muncul di Desktop) -->
+            <nav class="hidden md:flex items-center gap-9 text-sm font-semibold text-[#5C4735]">
+                <a href="#home" class="hover:text-amber-700 transition">Home</a>
+                <a href="#tentang" class="hover:text-amber-700 transition">Tentang Kami</a>
+                <a href="#varian" class="hover:text-amber-700 transition">Varian Risol</a>
+            </nav>
+
+            <!-- Tombol Pesan (Selalu Muncul di HP & Desktop) -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScKxHWzSoaNe4bYuTy-4RDfQTQcrySVZAPRSxN-V52J2m4hxA/viewform?usp=dialog"
+                target="_blank"
+                class="crispy-gradient hover:opacity-95 text-white text-xs sm:text-sm font-bold px-4 sm:px-6 py-2.5 sm:py-3 rounded-full shadow-lg shadow-amber-700/25 transition transform active:scale-95">
+                Pesan Sekarang
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. SECTION HOME -->
+    <section id="home" class="relative pt-10 pb-16 md:pt-24 md:pb-32 overflow-hidden">
+        <!-- Dekorasi Cahaya Hangat -->
+        <div class="absolute top-10 right-0 w-64 md:w-96 h-64 md:h-96 bg-amber-300/20 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute bottom-0 left-10 w-48 md:w-72 h-48 md:h-72 bg-orange-300/20 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Kolom Kiri: Headline -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 md:px-4 py-1.5 rounded-full bg-amber-100/80 border border-amber-300/60 text-amber-900 text-[10px] md:text-xs font-bold mb-4 md:mb-6">
+                        <span>🥟</span>
+                        <span>Krispi Kulit Panirnya • Lumer Isiannya</span>
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#291D12] leading-[1.12] mb-4 md:mb-6">
+                        Risol <span class="text-amber-700">Kitchen Stret</span>, Renyah di Luar, Lumer di Dalam.
+                    </h1>
+
+                    <p class="text-sm sm:text-base md:text-lg text-[#5C4735] leading-relaxed mb-6 md:mb-9 max-w-xl mx-auto lg:mx-0">
+                        Dibuat segar setiap hari. Praktis dipesan online untuk camilan santai hingga <strong>pesanan acara besar</strong>—tetap lancar meski hujan turun.
+                    </p>
+
+                    <!-- Tombol CTA Utama (Disembunyikan di HP jika Navbar sudah ada tombolnya, tapi kalau mau tetap ada, biarkan saja) -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 hidden sm:flex">
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScKxHWzSoaNe4bYuTy-4RDfQTQcrySVZAPRSxN-V52J2m4hxA/viewform?usp=dialog"
+                            target="_blank"
+                            class="crispy-gradient hover:opacity-95 text-white font-bold text-base px-8 py-4 rounded-2xl shadow-xl shadow-amber-800/20 transition transform hover:-translate-y-0.5 flex items-center gap-3">
+                            <span>Pesan Sekarang</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Kartu Visual -->
+                <div class="lg:col-span-5 mt-8 lg:mt-0">
+                    <div class="relative bg-white p-5 md:p-8 rounded-[2rem] border border-amber-900/10 shadow-2xl shadow-amber-950/10">
+                        <div class="aspect-[4/3] rounded-2xl bg-gradient-to-br from-amber-100 via-orange-50 to-amber-200 flex flex-col items-center justify-center p-4 md:p-6 text-center relative overflow-hidden">
+                            <!-- Gambar Maskot -->
+                            <img src="foto/maskot.jpg" alt="Maskot Risol Kitchen Stret" class="w-40 sm:w-64 h-auto object-contain drop-shadow-xl mb-2 hover:scale-105 transition duration-300">
+                            
+                            <!-- Badge Pojok -->
+                            <div class="absolute top-3 left-3 bg-[#291D12] text-amber-300 text-[10px] md:text-[11px] font-bold px-3 py-1 rounded-full">
+                                Freshly Fried
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 md:gap-3 mt-4 md:mt-6 pt-4 md:pt-5 border-t border-stone-100 text-center">
+                            <div>
+                                <p class="font-display font-extrabold text-sm md:text-lg text-[#291D12]">100%</p>
+                                <p class="text-[9px] md:text-[11px] text-[#7A624D] font-medium">Bahan Segar</p>
+                            </div>
+                            <div class="border-x border-stone-200">
+                                <p class="font-display font-extrabold text-sm md:text-lg text-amber-700">Acara Besar</p>
+                                <p class="text-[9px] md:text-[11px] text-[#7A624D] font-medium">Siap PO</p>
+                            </div>
+                            <div>
+                                <p class="font-display font-extrabold text-sm md:text-lg text-[#291D12]">Online</p>
+                                <p class="text-[9px] md:text-[11px] text-[#7A624D] font-medium">Tanpa Antre</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. SECTION TENTANG KAMI -->
+    <section id="tentang" class="py-12 md:py-20 bg-white border-y border-amber-900/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Kolom Kiri: Cerita -->
+                <div class="lg:col-span-5 order-2 lg:order-1">
+                    <div class="bg-[#FAF6F0] rounded-[2rem] p-6 md:p-8 border border-amber-900/10">
+                        <span class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-amber-700">Cerita UMKM Kami</span>
+                        <h3 class="font-display text-xl md:text-2xl font-extrabold text-[#291D12] mt-2 mb-3 md:mb-4">
+                            Dari Dapur Rumahan untuk Semua Momen
+                        </h3>
+                        <p class="text-xs md:text-sm text-[#5C4735] leading-relaxed mb-4 md:mb-6">
+                            <strong>Kitchen Stret</strong> hadir membawa cita rasa risol jajanan kaki lima dengan kualitas bahan premium, kulit tipis, serta lapisan tepung panir renyah keemasan.
+                        </p>
+                        <div class="space-y-2 md:space-y-3 text-[11px] md:text-sm font-semibold text-[#291D12]">
+                            <div class="flex items-center gap-3">
+                                <span class="w-5 h-5 md:w-6 md:h-6 rounded-full bg-amber-100 text-amber-800 flex items-center justify-center text-[10px] md:text-xs">✓</span>
+                                <span>Melayani pesanan besar & snack box</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="w-5 h-5 md:w-6 md:h-6 rounded-full bg-amber-100 text-amber-800 flex items-center justify-center text-[10px] md:text-xs">✓</span>
+                                <span>Pemesanan online meski cuaca hujan</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="w-5 h-5 md:w-6 md:h-6 rounded-full bg-amber-100 text-amber-800 flex items-center justify-center text-[10px] md:text-xs">✓</span>
+                                <span>Tersedia siap santap & frozen</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Penjelasan -->
+                <div class="lg:col-span-7 order-1 lg:order-2 text-center lg:text-left">
+                    <span class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-amber-700">Tentang Kami</span>
+                    <h2 class="font-display text-2xl md:text-4xl font-extrabold text-[#291D12] mt-2 mb-3 md:mb-5">
+                        Kenapa Memilih Kitchen Stret?
+                    </h2>
+                    <p class="text-xs md:text-base text-[#5C4735] leading-relaxed mb-6 md:mb-8">
+                        Kami percaya camilan sederhana bisa terasa istimewa jika dibuat dengan isian melimpah dan pencatatan pesanan yang rapi. Kini seluruh pemesanan terintegrasi digital agar akurat dan tepat waktu.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-3 md:gap-5">
+                        <div class="p-4 md:p-5 rounded-2xl bg-[#FAF6F0] border border-amber-900/10 text-left">
+                            <div class="text-xl md:text-2xl mb-1 md:mb-2">☔</div>
+                            <h4 class="font-display font-bold text-sm md:text-base text-[#291D12] mb-1">Tetap Lancar Saat Hujan</h4>
+                            <p class="text-[10px] md:text-xs text-[#5C4735] leading-relaxed">Pesanan masuk online dan langsung dijadwalkan dapur kami.</p>
+                        </div>
+                        <div class="p-4 md:p-5 rounded-2xl bg-[#FAF6F0] border border-amber-900/10 text-left">
+                            <div class="text-xl md:text-2xl mb-1 md:mb-2">📦</div>
+                            <h4 class="font-display font-bold text-sm md:text-base text-[#291D12] mb-1">Akurat untuk Acara Besar</h4>
+                            <p class="text-[10px] md:text-xs text-[#5C4735] leading-relaxed">Detail varian dan jadwal pengambilan tercatat otomatis.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECTION VARIAN RISOL -->
+    <section id="varian" class="py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10 md:mb-14">
+                <span class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-amber-700">Menu Pilihan</span>
+                <h2 class="font-display text-2xl md:text-4xl font-extrabold text-[#291D12] mt-2 mb-2 md:mb-3">
+                    Varian Risol Kitchen Stret
+                </h2>
+                <p class="text-xs md:text-base text-[#5C4735]">
+                    Tiga varian favorit dengan kulit renyah keemasan dan isian padat.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+                <!-- Varian 1: Risol Mayo -->
+                <div class="bg-white rounded-[2rem] border border-amber-900/10 overflow-hidden card-hover">
+                    <div class="h-48 md:h-56 relative overflow-hidden bg-amber-100">
+                        <img src="foto/mayo.jpg" alt="Risol Mayo" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-[#291D12] text-amber-300 text-[10px] md:text-xs font-bold px-3 py-1 rounded-full shadow-md z-10">
+                            Best Seller
+                        </span>
+                    </div>
+                    <div class="p-5 md:p-7">
+                        <div class="flex items-baseline justify-between mb-2 md:mb-3">
+                            <h3 class="font-display text-xl md:text-2xl font-extrabold text-[#291D12]">Risol Mayo</h3>
+                            <span class="font-display font-extrabold text-base md:text-lg text-amber-700">Rp 3.000</span>
+                        </div>
+                        <p class="text-xs md:text-sm text-[#5C4735] leading-relaxed">
+                            Perpaduan irisan <em>smoked beef</em> gurih, telur rebus segar, dan limpahan saus mayones creamy yang lumer di mulut.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Varian 2: Risol Ayam -->
+                <div class="bg-white rounded-[2rem] border border-amber-900/10 overflow-hidden card-hover">
+                    <div class="h-48 md:h-56 relative overflow-hidden bg-amber-100">
+                        <img src="foto/ayamm.jpg" alt="Risol Ayam" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-amber-700 text-white text-[10px] md:text-xs font-bold px-3 py-1 rounded-full shadow-md z-10">
+                            Favorit Gurih
+                        </span>
+                    </div>
+                    <div class="p-5 md:p-7">
+                        <div class="flex items-baseline justify-between mb-2 md:mb-3">
+                            <h3 class="font-display text-xl md:text-2xl font-extrabold text-[#291D12]">Risol Ayam</h3>
+                            <span class="font-display font-extrabold text-base md:text-lg text-amber-700">Rp 3.000</span>
+                        </div>
+                        <p class="text-xs md:text-sm text-[#5C4735] leading-relaxed">
+                            Isian daging ayam suwir yang dimasak dengan bumbu rempah pilihan—gurih, kaya rasa, dan cocok dinikmati kapan saja.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Varian 3: Risol Kentang -->
+                <div class="bg-white rounded-[2rem] border border-amber-900/10 overflow-hidden card-hover">
+                    <div class="h-48 md:h-56 relative overflow-hidden bg-amber-100">
+                        <img src="foto/kentangg.jpg" alt="Risol Kentang" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-emerald-700 text-white text-[10px] md:text-xs font-bold px-3 py-1 rounded-full shadow-md z-10">
+                            Klasik
+                        </span>
+                    </div>
+                    <div class="p-5 md:p-7">
+                        <div class="flex items-baseline justify-between mb-2 md:mb-3">
+                            <h3 class="font-display text-xl md:text-2xl font-extrabold text-[#291D12]">Risol Kentang</h3>
+                            <span class="font-display font-extrabold text-base md:text-lg text-amber-700">Rp 3.000</span>
+                        </div>
+                        <p class="text-xs md:text-sm text-[#5C4735] leading-relaxed">
+                            Potongan kentang dan wortel lembut berbalut bumbu ragout gurih klasik yang ringan dan digemari semua usia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Simpel -->
+    <footer class="bg-[#291D12] text-amber-100/80 py-8 md:py-10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs md:text-sm">
+            <div class="flex items-center gap-2.5">
+                <span class="w-7 h-7 md:w-8 md:h-8 rounded-lg crispy-gradient text-white font-display font-extrabold flex items-center justify-center text-xs md:text-sm">KS</span>
+                <span class="font-display font-bold text-white text-sm md:text-base">Kitchen Stret</span>
+            </div>
+            <p class="text-[10px] md:text-xs text-amber-200/60 text-center sm:text-left">© 2026 UMKM Kitchen Stret • Spesialis Risol Mayo, Ayam & Kentang.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
